@@ -452,6 +452,53 @@ flowchart LR
 ./gradlew test
 ```
 
+## Testes funcionais com Postman
+
+O projeto disponibiliza uma Collection do Postman com testes
+automatizados para verificar a disponibilidade da aplicação,
+o recebimento de eventos de telemetria e a validação dos
+dados enviados à API.
+
+### Cenários de teste
+
+| Cenário | Método | HTTP esperado | Testes |
+|---|---|---|---:|
+| Disponibilidade da aplicação | GET | 200 OK | 3 |
+| Telemetria válida | POST | 200 OK | 2 |
+| Placa inválida | POST | 400 Bad Request | 1 |
+| Velocidade negativa | POST | 400 Bad Request | 1 |
+| Velocidade não informada | POST | 400 Bad Request | 1 |
+| Veículo parado | POST | 200 OK | 2 |
+| **Total** | | | **10** |
+
+### Como executar os testes
+
+1. Inicie a aplicação:
+
+   ```bash
+   ./gradlew bootRun
+   ```
+
+2. Abra o Postman.
+3. Importe os arquivos disponíveis no diretório `postman`:
+   - `telemetry-api.postman_collection.json`
+   - `local.postman_environment.json`
+4. Selecione o ambiente `Local`.
+5. Abra a Collection `Telemetry API`.
+6. Clique em `Run`.
+7. Selecione todas as requisições e execute os testes.
+
+### Resultado obtido
+
+- Requisições executadas: 6
+- Testes aprovados: 10
+- Testes reprovados: 0
+- Taxa de aprovação: 100%
+
+Os testes verificam automaticamente os códigos de resposta HTTP,
+a disponibilidade da aplicação e o comportamento da API diante
+de dados válidos e inválidos.
+
 ### Boas práticas
 
 | Princípio | Aplicação |
