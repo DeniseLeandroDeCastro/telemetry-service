@@ -39,15 +39,16 @@
 - [08. Apache Kafka](#apache-kafka)
 - [09. Persistência de dados](#persistência-de-dados)
 - [10. Testes e qualidade de código](#testes-e-qualidade-de-código)
-- [11. Observabilidade](#observabilidade)
-- [12. Resiliência e idempotência](#resiliência-e-idempotência)
-- [13. CI/CD](#cicd)
-- [14. AWS](#aws)
-- [15. Conceitos técnicos](#conceitos-técnicos)
-- [16. Evolução do projeto](#evolução-do-projeto)
-- [17. Referências](#referências)
-- [18. Autora](#autora)
-- [19. Testes funcionais com Postman](#testes-funcionais-com-postman)
+- [11. Testes funcionais com Postman](#testes-funcionais-com-postman)
+- [12. Observabilidade](#observabilidade)
+- [13. Resiliência e idempotência](#resiliência-e-idempotência)
+- [14. CI/CD](#cicd)
+- [15. AWS](#aws)
+- [16. Conceitos técnicos](#conceitos-técnicos)
+- [17. Evolução do projeto](#evolução-do-projeto)
+- [18. Referências](#referências)
+- [19. Autora](#autora)
+- 
 
 ---
 
