@@ -5,7 +5,7 @@
 
 # TELEMETRY SERVICE
 
-### Telemetria veicular orientada a eventos
+## Telemetria veicular orientada a eventos
 
 ![Java](https://img.shields.io/badge/Java-17-173C50?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-4.2.1-173C50?style=for-the-badge&logo=springboot&logoColor=white)
@@ -29,25 +29,25 @@
 
 ## Índice
 
-- [01. Sobre o projeto](#sobre-o-projeto)
-- [02. Contexto e regra de negócio](#contexto-e-regra-de-negócio)
-- [03. Arquitetura da solução](#arquitetura-da-solução)
-- [04. Tecnologias](#tecnologias)
-- [05. Estrutura do projeto](#estrutura-do-projeto)
-- [06. Como executar](#como-executar)
-- [07. Documentação da API](#documentação-da-api)
-- [08. Apache Kafka](#apache-kafka)
-- [09. Persistência de dados](#persistência-de-dados)
-- [10. Testes e qualidade de código](#testes-e-qualidade-de-código)
-- [11. Testes funcionais com Postman](#testes-funcionais-com-postman)
-- [12. Observabilidade](#observabilidade)
-- [13. Resiliência e idempotência](#resiliência-e-idempotência)
-- [14. CI/CD](#cicd)
-- [15. AWS](#aws)
-- [16. Conceitos técnicos](#conceitos-técnicos)
-- [17. Evolução do projeto](#evolução-do-projeto)
-- [18. Referências](#referências)
-- [19. Autora](#autora)
+- [Sobre o projeto](#sobre-o-projeto)
+- [Contexto e regra de negócio](#contexto-e-regra-de-negócio)
+- [Arquitetura da solução](#arquitetura-da-solução)
+- [Tecnologias](#tecnologias)
+- [Estrutura do projeto](#estrutura-do-projeto)
+- [Como executar](#como-executar)
+- [Documentação da API](#documentação-da-api)
+- [Apache Kafka](#apache-kafka)
+- [Persistência de dados](#persistência-de-dados)
+- [Testes e qualidade de código](#testes-e-qualidade-de-código)
+- [Testes funcionais com Postman](#testes-funcionais-com-postman)
+- [Observabilidade](#observabilidade)
+- [Resiliência e idempotência](#resiliência-e-idempotência)
+- [CI/CD](#cicd)
+- [AWS](#aws)
+- [Conceitos técnicos](#conceitos-técnicos)
+- [Evolução do projeto](#evolução-do-projeto)
+- [Referências](#referências)
+- [Autora](#autora)
   
 
 ---
