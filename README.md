@@ -176,7 +176,8 @@ armazenar os alertas de excesso de velocidade.
 | Apache Kafka | Comunicação orientada a eventos | Planejado |
 | Kotlin | Desenvolvimento do serviço de alertas | Planejado |
 | PostgreSQL | Persistência de dados | Planejado |
-| JUnit | Testes automatizados | Planejado |
+| JUnit | Testes automatizados | Implementado |
+| MockMvc | Testes da camada REST | Implementado |
 | Mockito | Simulação de dependências nos testes | Planejado |
 | Docker | Execução de containers | Ambiente configurado |
 | Docker Compose | Gerenciamento de containers | Ambiente configurado |
@@ -422,11 +423,38 @@ acompanhando a implementação das funcionalidades.
 
 Verificam o comportamento de pequenas unidades
 de código de forma isolada.
+Neste projeto, utilizamos JUnit e Jakarta Bean Validation
+para verificar as restrições definidas no DTO de telemetria,
+sem inicializar o contexto do Spring Boot.
+Foram utilizados testes parametrizados para reduzir
+a duplicação de código e ampliar os cenários de validação.
+
+| Cenário | Testes |
+|---|---:|
+| Telemetria válida | 1 |
+| Placa inválida | 4 |
+| Velocidade inválida | 4 |
+| Veículo parado | 1 |
+| **Total** | **10** |
 
 ### Testes de integração
 
 Verificam se diferentes componentes funcionam
 corretamente quando utilizados em conjunto.
+Utilizamos SpringBootTest para verificar a inicialização
+do contexto da aplicação e MockMvc com WebMvcTest
+para testar especificamente a camada REST.
+Os testes com MockMvc simulam requisições HTTP
+sem precisar iniciar um servidor HTTP real.
+
+| Cenário | Testes |
+|---|---:|
+| Inicialização do contexto Spring Boot | 1 |
+| Telemetria válida | 1 |
+| Telemetria inválida | 5 |
+| Veículo parado | 1 |
+| JSON malformado | 1 |
+| **Total** | **9** |
 
 ### TDD — Test Driven Development
 
@@ -728,10 +756,12 @@ revisadas e validadas através de testes.
 
 ### Etapa 02 — API REST
 
-- [ ] Criação do endpoint de telemetria.
-- [ ] Validação dos dados recebidos.
-- [ ] Tratamento de exceções.
-- [ ] Implementação de testes automatizados.
+- [x] Criação do endpoint de telemetria.
+- [x] Validação dos dados recebidos.
+- [ ] Tratamento personalizado de exceções.
+- [x] Implementação de testes funcionais com Postman.
+- [x] Implementação de testes de validação com JUnit.
+- [x] Implementação de testes da API com MockMvc.
 
 ### Etapa 03 — Apache Kafka
 
