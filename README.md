@@ -48,7 +48,6 @@
 - [17. Evolução do projeto](#evolução-do-projeto)
 - [18. Referências](#referências)
 - [19. Autora](#autora)
-  
 
 ---
 
